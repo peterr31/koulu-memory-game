@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muistipeli</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h1>Muistipeli</h1>
+
+    <div class="controls">
+        <label>Kortteja: <span id="cardCountValue">16</span>
+            <input type="range" id="cardCount" min="4" max="30" step="2" value="16">
+        </label>
+        <label>Kortit
+            <select id="cardType">
+                <option value="0">Emojit</option>
+                <option value="1">Kuvat</option>
+            </select>
+        </label>
+        <label>Tausta
+            <input type="color" id="bgColorPicker" value="#ffffff">
+        </label>
+        <button id="startBtn">Aloita peli</button>
+    </div>
+
+    <div class="stats">
+        <span id="timer">0.0s</span>
+        <span id="tries">Yrityksiä: 0</span>
+    </div>
+
+    <div id="game-board"></div>
+    <script type="module" src="./js/game.js"></script>
+</body>
+</html>
